@@ -1,4 +1,4 @@
-name: Basic Python CI
+name: Run Python Test
 
 on:
   push:
@@ -17,4 +17,4 @@ jobs:
       with:
         python-version: '3.x'
     - name: Run test_case_01.py
-      run: python Run test_case_01.py
+      run: python test_case_01.py
